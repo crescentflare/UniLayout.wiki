@@ -1,12 +1,12 @@
 # Overview
 
-The iOS layout system works by flagging a UIView as changed when adjusting certain properties (like bounds and text). Flagged views will layout there subviews immediately (when calling layoutIfNeeded), or in the next run loop.
+The iOS layout system works by flagging a UIView as changed when adjusting certain properties (like bounds and text). Flagged views will layout their subviews immediately (when calling layoutIfNeeded), or in the next run loop.
 
 ## Flagging views
 
 * When changing the frame or bounds of a UIView, it will flag itself and its parent (but not its parent's parent)
 * Calling setNeedsLayout only flags the view itself
-* Other properties flagging a view to be documented
+* Todo: list other properties flagging a view for layout
 
 ## The layout process
 
