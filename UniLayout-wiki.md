@@ -1,4 +1,4 @@
-# UniLayout wiki
+# An overview
 
 Contains a list of technical information about the layout systems used in the supported platforms and more information on how to use UniLayout in the future.
 
