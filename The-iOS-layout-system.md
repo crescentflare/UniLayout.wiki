@@ -26,3 +26,5 @@ During layout, views will be measured to determine their position and sizes by A
 
 * When a view changes a property or content affecting layout, only its direct parent is notified. Because there can be multiple parents further up the view tree, the layout will miss some important updates
 * There is unclarity on how to correctly measure a view when, for example, the height depends on the given width. The size in systemLayoutSizeFitting can either be a limit or the exact size (in the first case the height could be smaller than in the second case)
+* The scroll view has 2 possible subviews to display the scrollbars which can not be identified
+* In the table view cells, some margins and icon sizes are unknown (like the chevron icon and the icons used in edit mode)
