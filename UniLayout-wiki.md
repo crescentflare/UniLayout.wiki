@@ -6,5 +6,5 @@ Contains a list of technical information about the layout systems used in the su
 
 There are differences on how the actual layout system works between Android and iOS. There is a subpage for each platform which will contain more detailed information:
 
-* The iOS layout system
-* The Android layout system
+* [[The iOS layout system]]
+* [[The Android layout system]]
