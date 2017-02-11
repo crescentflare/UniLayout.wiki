@@ -21,3 +21,8 @@ During layout, views will be measured to determine their position and sizes by A
 * intrinsicContentSize: returns a size which matches its content (and doesn't change depending on available height or width), for example the size of an image on a UIImageView. This size can change if the content of the view is updated (for example, a new image is set on an image view)
 * sizeThatFits: measures a size depending on available width or height. With the addition of AutoLayout, the function below is the replacement of sizeThatFits
 * systemLayoutSizeFitting: measures the view based on a given size with certain constraints. If the given size is zero (or UILayoutFittingCompressedSize), the view should return its smallest possible size (but can still take all the space that it needs). Otherwise, the given size is the limit and the view shouldn't return a bigger size, even if it needs it. The optional parameters are width and height constraint priorities, used in AutoLayout (to control the priority of the size parameter against the constraints on the view itself)
+
+## What UniLayout tries to fix
+
+* When a view changes a property or content affecting layout, only its direct parent is notified. Because there can be multiple parents further up the view tree, the layout will miss some important updates
+* There is unclarity on how to correctly measure a view when, for example, the height depends on the given width. The size in systemLayoutSizeFitting can either be a limit or the exact size (in the first case the height could be smaller than in the second case)
