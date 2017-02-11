@@ -4,7 +4,7 @@ The iOS layout system works by flagging a UIView as changed when adjusting certa
 
 ## Flagging views
 
-* When changing the frame or bounds of a UIView, it will flag itself and its parent
+* When changing the frame or bounds of a UIView, it will flag itself and its parent (but not its parent's parent)
 * Calling setNeedsLayout only flags the view itself
 * Other properties flagging a view to be documented
 
